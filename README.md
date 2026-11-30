@@ -118,6 +118,7 @@
 - [Compose](https://github.com/mentalisttraceur/python-compose) ★34 - The classic compose, with all the Pythonic features.
 - [Iterpy](https://github.com/MartinBernstorff/Iterpy) ★12 - map, filter etc. as methods on a sequence.
 - [enumerio](https://github.com/samedit66/enumerio) ★2 - Enum and Map from Elixir programming language brought into Python.
+- [pyrio](https://github.com/kaliv0/pyrio) *2 - Functional-style Streams library for processing collections and files using fluent API's.
 
 #### Return types
 
