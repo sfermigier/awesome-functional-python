@@ -133,6 +133,7 @@
 
 - [Pyrsistent](https://github.com/tobgu/pyrsistent) ★2203 - "Persistent/Immutable/Functional data structures for Python".
 - [Immutables](https://github.com/MagicStack/immutables) ★1205 - "An immutable mapping type for Python."
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 Dead projects:
 
