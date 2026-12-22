@@ -82,6 +82,7 @@
 
 #### General
 
+- [Expression](https://github.com/dbrattli/Expression) - Practical functional programming for Python, inspired by F#.
 - [fn.py](https://github.com/kachayev/fn.py) ★3054 - "Functional programming in Python: implementation of missing features to enjoy FP" (unmaintained since 2014).
 - [toolz](https://github.com/pytoolz/toolz) ★2978 - "A functional standard library for Python".
 - [funcy](https://github.com/suor/funcy) ★2399 - "A fancy and practical functional tools".
